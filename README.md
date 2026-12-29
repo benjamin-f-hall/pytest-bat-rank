@@ -1,0 +1,1 @@
+Queries a SQLite database of pytest durations and battery drain readings, ranks the slowest cases under a line cap, and emits a unified diff.
